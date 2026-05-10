@@ -1,0 +1,20 @@
+{
+  "name": "curso-nodejs",
+  "version": "0.0.1",
+  "description": "Curso de NodeJS y Express",
+  "license": "ISC",
+  "author": "Sebastian Zapata",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start":"json-server --watch src/db.json",
+    "dev": "nodemon src/app.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "json-server": "^1.0.0-beta.15"
+  }
+}

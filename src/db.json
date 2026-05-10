@@ -1,0 +1,90 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nombre": "Sebastian",
+      "correo": "sebastian@dev.com",
+      "rol": "Backend Developer",
+      "tecnologias": [
+        "Node.js",
+        "Express",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "2",
+      "nombre": "Laura",
+      "correo": "laura@dev.com",
+      "rol": "Frontend Developer",
+      "tecnologias": [
+        "React",
+        "JavaScript",
+        "Bootstrap"
+      ]
+    },
+    {
+      "id": "3",
+      "nombre": "Carlos",
+      "correo": "carlos@dev.com",
+      "rol": "Full Stack Developer",
+      "tecnologias": [
+        "Laravel",
+        "Vue",
+        "PostgreSQL"
+      ]
+    }
+  ],
+  "proyectos": [
+    {
+      "id": "1",
+      "nombre": "Sistema de Inventario",
+      "tecnologia": "Node.js",
+      "estado": "En desarrollo"
+    },
+    {
+      "id": "2",
+      "nombre": "App de Tareas",
+      "tecnologia": "React",
+      "estado": "Finalizado"
+    },
+    {
+      "id": "3",
+      "nombre": "API Escolar",
+      "tecnologia": "Laravel",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "jioeAYTRW9M",
+      "nombre": "Crear imagen Docker",
+      "tecnologia": "Docker",
+      "estado": "Pendiente"
+    }
+  ],
+  "tareas": [
+    {
+      "id": "1",
+      "titulo": "Crear API REST",
+      "completada": false,
+      "proyectoId": 1
+    },
+    {
+      "id": "2",
+      "titulo": "Diseñar interfaz",
+      "completada": true,
+      "proyectoId": 2
+    },
+    {
+      "id": "3",
+      "titulo": "Conectar base de datos",
+      "completada": false,
+      "proyectoId": 3
+    },
+    {
+      "titulo": "Desplegar Proyecto en Railway",
+      "completada": true,
+      "proyectoId": 4,
+      "id": "VZtYSAkrtD0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
